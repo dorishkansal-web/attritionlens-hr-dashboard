@@ -1,0 +1,6 @@
+{
+  "name": "AttritionLens – HR Attrition Story Desk",
+  "description": "An interactive HR analytics and business storytelling dashboard analyzing employee attrition, exit drivers, and retention actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
